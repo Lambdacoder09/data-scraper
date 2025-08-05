@@ -1,6 +1,7 @@
-Name,Age,maths_Marks,physics_Marks,City,Total_Marks
-Zayed,25.0,88,85,Dehradun,173
-Ali,30.0,92,90,Delhi,182
-Neha,,79,75,Mumbai,154
-,28.0,88,80,Delhi,168
-Ali,30.0,92,90,Delhi,182
+CustomerID,Name,Age,Email,City
+101,Zayed,25,zayed@example.com,Dehradun
+102,Ali,,ali@example.com,Delhi
+103,,30,neha@example.com,Mumbai
+104,Ali,30,ali@example.com,Delhi
+105,Ravi,29,ravi@example.com,
+106,Zoya,26,,Delhi
